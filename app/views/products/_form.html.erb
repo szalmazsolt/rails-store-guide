@@ -1,0 +1,16 @@
+<%= form_with model: product do |f| %>
+  
+  <% if f.object.errors.any? %>
+    <p class="error"><%= f.object.errors.full_messages.first %></p>
+  <% end %>
+
+  <div>
+    <%= f.label :name %>
+    <%= f.text_field :name %>
+  </div>
+
+  <div>
+    <%= f.submit %>
+  </div>
+
+<% end %>
